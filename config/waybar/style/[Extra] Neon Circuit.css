@@ -1,0 +1,185 @@
+/* ----------- 💫 JaKooLit Custom Dark Minimal -------- */
+
+@define-color bar-bg rgba(0, 0, 0, 0);
+@define-color main-bg rgba(0, 0, 0, 0.72);
+@define-color main-fg #ffffff;
+@define-color wb-act-bg #ffffff;
+@define-color wb-act-fg #000000;
+@define-color wb-hvr-bg rgba(255,255,255,0.10);
+@define-color wb-hvr-fg #ffffff;
+
+* {
+    border: none;
+    border-radius: 0px;
+    font-family: "JetBrainsMono Nerd Font";
+    font-weight: bold;
+    min-height: 0;
+    font-size: 97%;
+    font-feature-settings: '"zero", "ss01", "ss02", "ss03", "ss04", "ss05", "cv31"';
+}
+
+window#waybar {
+    background: @bar-bg;
+}
+
+tooltip {
+    background: rgba(0,0,0,0.90);
+    color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+/* ---------------- WORKSPACES ---------------- */
+
+#taskbar button,
+#workspaces button {
+    box-shadow: none;
+    text-shadow: none;
+
+    padding: 2px 8px;
+
+    margin-top: 2px;
+    margin-bottom: 2px;
+
+    color: #ffffff;
+
+    background: rgba(0,0,0,0.72);
+
+    border-radius: 10px;
+    border: 1px solid rgba(255,255,255,0.12);
+
+    transition: all 0.3s ease;
+}
+
+#taskbar button.active,
+#workspaces button.active {
+    background: #ffffff;
+    color: #000000;
+
+    border-radius: 12px;
+
+    padding-left: 12px;
+    padding-right: 12px;
+
+    border: 1px solid #ffffff;
+}
+
+#taskbar button:hover,
+#workspaces button:hover {
+    background: rgba(255,255,255,0.10);
+    color: #ffffff;
+}
+
+/* ---------------- GLOBAL MODULES ---------------- */
+
+#backlight,
+#backlight-slider,
+#battery,
+#bluetooth,
+#clock,
+#cpu,
+#disk,
+#idle_inhibitor,
+#keyboard-state,
+#memory,
+#mode,
+#network,
+#power-profiles-daemon,
+#pulseaudio,
+#pulseaudio-slider,
+#taskbar,
+#temperature,
+#tray,
+#window,
+#wireplumber,
+#workspaces,
+#custom-backlight,
+#custom-nightlight,
+#custom-browser,
+#custom-cava_mviz,
+#custom-cycle_wall,
+#custom-dot_update,
+#custom-file_manager,
+#custom-keybinds,
+#custom-keyboard,
+#custom-light_dark,
+#custom-lock,
+#custom-hint,
+#custom-hypridle,
+#custom-menu,
+#custom-playerctl,
+#custom-power_vertical,
+#custom-power,
+#custom-quit,
+#custom-reboot,
+#custom-settings,
+#custom-spotify,
+#custom-swaync,
+#custom-tty,
+#custom-updater,
+#custom-hyprpicker,
+#custom-weather {
+    color: #ffffff;
+
+    background: rgba(0,0,0,0.72);
+
+    opacity: 1;
+
+    margin: 3px;
+    padding-left: 8px;
+    padding-right: 8px;
+
+    border-radius: 14px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+}
+
+/* ---------------- SPECIAL MODULES ---------------- */
+
+#workspaces {
+    padding-right: 8px;
+    padding-left: 8px;
+}
+
+#taskbar {
+    padding: 0px;
+}
+
+#window {
+    color: #ffffff;
+}
+
+#clock {
+    padding-left: 12px;
+    padding-right: 12px;
+}
+
+#tray {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+#battery {
+    padding-right: 12px;
+}
+
+#pulseaudio.muted {
+    color: #ff5555;
+}
+
+#idle_inhibitor.activated {
+    color: #39FF14;
+}
+
+#temperature.critical {
+    background-color: #ff0000;
+    color: #ffffff;
+}
+
+/* ---------------- ANIMATIONS ---------------- */
+
+@keyframes blink {
+    to {
+        color: #000000;
+    }
+}
