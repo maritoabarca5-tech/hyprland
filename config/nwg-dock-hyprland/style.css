@@ -1,0 +1,54 @@
+window {
+    background: rgba(0,0,0,0.78);
+
+    border-radius: 18px;
+
+    border: 1px solid rgba(255,255,255,0.12);
+
+    padding: 3px;
+}
+
+button {
+    background: transparent;
+
+    border-radius: 12px;
+
+    border: none;
+
+    margin: 1px;
+
+    padding: 1px;
+
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background: rgba(255,255,255,0.08);
+}
+
+image {
+    padding: 2px;
+}
+
+#box {
+  /* Define attributes of the box surrounding icons here */
+  padding: 10px
+}
+
+#active {
+	/* This is to underline the button representing the currently active window */
+	border-bottom: solid 1px;
+	border-color: rgba(255, 255, 255, 0.3)
+}
+
+button, image {
+	background: none;
+	border-style: none;
+	box-shadow: none;
+	color: #999
+}
+
+
+button:focus {
+	box-shadow: none
+}

@@ -1,0 +1,6 @@
+**/.initial_startup_done
+**/wallpaper_effects/.wallpaper_current
+**/wallpaper_effects/.wallpaper_modified
+*.bak
+sddm-themes/sddm-astronaut-theme/.git/
+**/UserConfigs/ENVariables.conf

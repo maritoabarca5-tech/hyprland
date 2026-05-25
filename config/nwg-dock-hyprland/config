@@ -1,0 +1,7 @@
+-position bottom
+-layer top
+-sticky
+-padding 8
+-spacing 12
+-icon-size 48
+-css ~/.config/nwg-dock-hyprland/style.css
